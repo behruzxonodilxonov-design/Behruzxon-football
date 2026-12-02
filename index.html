@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BEHRUZXON FOOTBALL</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d18;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #101a2b;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #19e68c;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #19e68c;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+    linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.3)),
+    url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=90') center/cover;
+}
+
+.hero h1 {
+    font-size: 55px;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #19e68c;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #19e68c;
+    color: #06130d;
+    padding: 15px 30px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+    border-left: 5px solid #19e68c;
+    padding-left: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #142137;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #19e68c;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 1.5;
+}
+
+.teams {
+    background: #101a2b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #142137;
+}
+
+td, th {
+    padding: 17px;
+    text-align: center;
+    border-bottom: 1px solid #34445a;
+}
+
+th {
+    background: #19e68c;
+    color: #07150e;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #101a2b;
+    color: #aaa;
+}
+
+@media(max-width:700px) {
+    header {
+        justify-content: center;
+    }
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚽ BEHRUZXON</div>
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#news">Yangiliklar</a>
+        <a href="#players">Futbolchilar</a>
+        <a href="#teams">Klublar</a>
+        <a href="#table">Jadval</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>FUTBOL OLAMIGA <span>XUSH KELIBSIZ!</span></h1>
+        <p>Eng so'nggi futbol yangiliklari, mashhur futbolchilar va sevimli klublaringiz bir joyda.</p>
+        <a href="#news" class="btn">Yangiliklarni ko'rish</a>
+    </div>
+</div>
+
+<section id="news">
+    <h2 class="section-title">🔥 Futbol yangiliklari</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600" alt="Futbol maydoni">
+            <div class="card-content">
+                <h3>Futbol olami</h3>
+                <p>Eng qiziqarli futbol uchrashuvlari va yangiliklari.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600" alt="Futbol o'yini">
+            <div class="card-content">
+                <h3>Chempionlar ligasi</h3>
+                <p>Yevropaning eng kuchli jamoalari kurashi.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600" alt="Futbol to'pi">
+            <div class="card-content">
+                <h3>Yangi mavsum</h3>
+                <p>Yangi mavsumdagi qiziqarli uchrashuvlar.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="players">
+    <h2 class="section-title">⭐ Mashhur futbolchilar</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600" alt="Futbolchi">
+            <div class="card-content">
+                <h3>Lionel Messi</h3>
+                <p>Argentina terma jamoasi yulduzi.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600" alt="Futbolchi">
+            <div class="card-content">
+                <h3>Cristiano Ronaldo</h3>
+                <p>Portugaliya futbol afsonasi.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=600" alt="Futbolchi">
+            <div class="card-content">
+                <h3>Kylian Mbappe</h3>
+                <p>Fransiyaning mashhur hujumchisi.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="teams" id="teams">
+    <h2 class="section-title">🏆 Mashhur klublar</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="card-content">
+                <h3>⚪ Real Madrid</h3>
+                <p>Ispaniyaning mashhur futbol klubi.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>🔵 Barcelona</h3>
+                <p>Kataloniyaning mashhur futbol klubi.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>🔴 Manchester United</h3>
+                <p>Angliyaning mashhur futbol klubi.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <h3>🔵 Manchester City</h3>
+                <p>Angliyaning kuchli futbol klubi.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="table">
+    <h2 class="section-title">📊 Futbol jadvali</h2>
+    <table>
+        <tr>
+            <th>№</th>
+            <th>Klub</th>
+            <th>O'yin</th>
+            <th>Ochko</th>
+        </tr>
+        <tr><td>1</td><td>Real Madrid</td><td>10</td><td>25</td></tr>
+        <tr><td>2</td><td>Barcelona</td><td>10</td><td>23</td></tr>
+        <tr><td>3</td><td>Manchester City</td><td>10</td><td>21</td></tr>
+        <tr><td>4</td><td>Arsenal</td><td>10</td><td>19</td></tr>
+    </table>
+</section>
+
+<footer>
+    <h3>⚽ BEHRUZXON FOOTBALL</h3>
+    <p>© 2026 Barcha huquqlar himoyalangan.</p>
+    <p>Futbol — bu shunchaki o'yin emas!</p>
+</footer>
+
+</body>
+</html>
